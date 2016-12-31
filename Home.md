@@ -47,22 +47,20 @@
 
 #### CA_RemoveBuilding
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
->	* `Float:radius`: Float:radius_INFO
+>	* `modelid`: The model to be removed
+>	* `Float:x, Float:y, Float:z`: The coordinates in which the objects will be removed
+>	* `Float:radius`: The radius around the specified point to remove from
 >* **Returns:**
 >	* 0 when the map is already initialized
->	* 1 when successfully removed
->* **Remarks:**
->	You must use this function before using `CA_Init`
+>	* 1 when successfully removed>	You must use this function before using `CA_Init`
  
 ***
 
 #### CA_RayCastLine
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -72,42 +70,38 @@
 
 #### CA_RayCastLineID
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
 >* **Returns:**
 >	* -1 if the ray collided with a static object or water
 >	* 0 if the ray didn't collide with anything
->	* The index of the object the ray collided
->* **Remarks:**
->	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
+>	* The index of the object the ray collided>	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
  
 ***
 
 #### CA_RayCastLineExtraID
 >* **Parameters:**
->	* `type`: type_INFO
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
+>	* `type`: The extra ID index
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
 >* **Returns:**
 >	* -1 if the ray collided with a static object or water
 >	* -1 if the extra ID is unmodified
 >	* 0 if the ray didn't collide with anything
->	* The index of the object the ray collided
->* **Remarks:**
->	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
+>	* The index of the object the ray collided>	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
  
 ***
 
 #### CA_RayCastMultiLine
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `Float:retx[], Float:rety[], Float:retz[]`: Float:retx[], Float:rety[], Float:retz[]_INFO
->	* `Float:retdist[]`: Float:retdist[]_INFO
->	* `ModelIDs[]`: ModelIDs[]_INFO
->	* `size = sizeof(retx)`: size = sizeof(retx)_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `Float:retx[], Float:rety[], Float:retz[]`: The points that the ray collided
+>	* `Float:retdist[]`: The distances between the beginning point and the point collided
+>	* `ModelIDs[]`: The object models that the ray collided
+>	* `size = sizeof(retx)`: The maximum number of points to collide
 >* **Returns:**
 >	* -1 if the ray collided with more points than than permitted by the `size` parameter
 >	* 0 if the ray didn't collide with anything
@@ -117,10 +111,10 @@
 
 #### CA_RayCastLineAngle
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
->	* `&Float:rx, &Float:ry, &Float:rz`: &Float:rx, &Float:ry, &Float:rz_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
+>	* `&Float:rx, &Float:ry, &Float:rz`: The rotation of the face that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -130,10 +124,10 @@
 
 #### CA_RayCastReflectionVector
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
->	* `&Float:nx, &Float:ny, &Float:nz`: &Float:nx, &Float:ny, &Float:nz_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
+>	* `&Float:nx, &Float:ny, &Float:nz`: The reflection vector of the face that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -143,10 +137,10 @@
 
 #### CA_RayCastLineNormal
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
->	* `&Float:nx, &Float:ny, &Float:nz`: &Float:nx, &Float:ny, &Float:nz_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
+>	* `&Float:nx, &Float:ny, &Float:nz`: The surface normal of the face that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -156,9 +150,9 @@
 
 #### CA_ContactTest
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
+>	* `modelid`: The object model to be tested
+>	* `Float:x, Float:y, Float:z`: The object position to test
+>	* `Float:rx, Float:ry, Float:rz`: The object rotation to test
 >* **Returns:**
 >	* 0 if the object model doesn't collide with the world with the specified
 >	* 1 otherwise
@@ -167,8 +161,8 @@
 
 #### CA_EulerToQuat
 >* **Parameters:**
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
->	* `&Float:x, &Float:y, &Float:z, &Float:w`: &Float:x, &Float:y, &Float:z, &Float:w_INFO
+>	* `Float:rx, Float:ry, Float:rz`: GTA euler rotations to be converted
+>	* `&Float:x, &Float:y, &Float:z, &Float:w`: The quaternion angles returned
 >* **Returns:**
 >	* Always 1
  
@@ -176,8 +170,8 @@
 
 #### CA_QuatToEuler
 >* **Parameters:**
->	* `&Float:x, &Float:y, &Float:z, &Float:w`: &Float:x, &Float:y, &Float:z, &Float:w_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
+>	* `&Float:x, &Float:y, &Float:z, &Float:w`: The quaternion angles to be converted
+>	* `Float:rx, Float:ry, Float:rz`: GTA euler rotations returned
 >* **Returns:**
 >	* Always 1
  
@@ -185,9 +179,9 @@
 
 #### CA_GetModelBoundingSphere
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `&Float:offx, &Float:offy, &Float:offz`: &Float:offx, &Float:offy, &Float:offz_INFO
->	* `&Float:radius`: &Float:radius_INFO
+>	* `modelid`: The object model
+>	* `&Float:offx, &Float:offy, &Float:offz`: The offset of the model's bounding sphere
+>	* `&Float:radius`: The radius of the model's bounding sphere
 >* **Returns:**
 >	* 0 if the model is invalid
 >	* 1 otherwise
@@ -196,9 +190,9 @@
 
 #### CA_GetModelBoundingBox
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `&Float:minx, &Float:miny, &Float:minz`: &Float:minx, &Float:miny, &Float:minz_INFO
->	* `&Float:maxx, &Float:maxy, &Float:maxz`: &Float:maxx, &Float:maxy, &Float:maxz_INFO
+>	* `modelid`: The object model
+>	* `&Float:minx, &Float:miny, &Float:minz`: The "minimum" point of the model's bounding box
+>	* `&Float:maxx, &Float:maxy, &Float:maxz`: The "maximum" point of the model's bounding box
 >* **Returns:**
 >	* 0 if the model is invalid
 >	* 1 otherwise
@@ -207,9 +201,9 @@
 
 #### CA_SetObjectExtraID
 >* **Parameters:**
->	* `index`: index_INFO
->	* `type`: type_INFO
->	* `data`: data_INFO
+>	* `index`: The index of the ColAndreas object
+>	* `type`: The index of the extra ID to be set
+>	* `data`: The data stored in the extra ID
 >* **Returns:**
 >	* Always 1 (which needs to be changed to be like CA_GetObjectExtraID's returns...)
  
@@ -217,8 +211,8 @@
 
 #### CA_GetObjectExtraID
 >* **Parameters:**
->	* `index`: index_INFO
->	* `type`: type_INFO
+>	* `index`: The index of the ColAndreas object
+>	* `type`: The index of the extra ID to be set
 >* **Returns:**
 >	* -1 if the index or type is invalid
 >	* The data stored in the extra ID
@@ -227,11 +221,11 @@
 
 #### CA_RayCastLineEx
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
->	* `&Float:rx, &Float:ry, &Float:rz, &Float:rw`: &Float:rx, &Float:ry, &Float:rz, &Float:rw_INFO
->	* `&Float:cx, &Float:cy, &Float:cz`: &Float:cx, &Float:cy, &Float:cz_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
+>	* `&Float:rx, &Float:ry, &Float:rz, &Float:rw`: The quaternion rotation of the object that the ray collided
+>	* `&Float:cx, &Float:cy, &Float:cz`: The position of the object that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -241,12 +235,12 @@
 
 #### CA_RayCastLineAngleEx
 >* **Parameters:**
->	* `Float:StartX, Float:StartY, Float:StartZ`: Float:StartX, Float:StartY, Float:StartZ_INFO
->	* `Float:EndX, Float:EndY, Float:EndZ`: Float:EndX, Float:EndY, Float:EndZ_INFO
->	* `&Float:x, &Float:y, &Float:z`: &Float:x, &Float:y, &Float:z_INFO
->	* `&Float:rx, &Float:ry, &Float:rz`: &Float:rx, &Float:ry, &Float:rz_INFO
->	* `&Float:ocx, &Float:ocy, &Float:ocz`: &Float:ocx, &Float:ocy, &Float:ocz_INFO
->	* `&Float:orx, &Float:ory, &Float:orz`: &Float:orx, &Float:ory, &Float:orz_INFO
+>	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
+>	* `Float:EndX, Float:EndY, Float:EndZ`: The ending point of the ray
+>	* `&Float:x, &Float:y, &Float:z`: The point that the ray collided
+>	* `&Float:rx, &Float:ry, &Float:rz`: The rotation of the face that the ray collided
+>	* `&Float:ocx, &Float:ocy, &Float:ocz`: The position of the object that the ray collided
+>	* `&Float:orx, &Float:ory, &Float:orz`: The rotation of the object that the ray collided
 >* **Returns:**
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
@@ -256,22 +250,20 @@
 
 #### CA_CreateObject
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
->	* `bool:add = false`: bool:add = false_INFO
+>	* `modelid`: The collision model to create
+>	* `Float:x, Float:y, Float:z`: The position in which to create the collision model
+>	* `Float:rx, Float:ry, Float:rz`: The rotation of the collision model
+>	* `bool:add = false`: Whether or not to store this objects index for manual management
 >* **Returns:**
 >	* -1 if the specified model has no collision (should be changed to -2, to avoid confusion with unmanaged objects)
 >	* -1 if `add` is false
->	* The index of the created collision object
->* **Remarks:**
->	ONLY CREATES THE COLLISION, NOT THE IN-GAME OBJECT
+>	* The index of the created collision object>	ONLY CREATES THE COLLISION, NOT THE IN-GAME OBJECT
  
 ***
 
 #### CA_DestroyObject
 >* **Parameters:**
->	* `index`: index_INFO
+>	* `index`: The index of the object to be destroyed
 >* **Returns:**
 >	* -1 if the specified model has no collision (should be changed to -2, to avoid confusion with unmanaged objects)
 >	* -1 if `add` is false
@@ -281,8 +273,8 @@
 
 #### CA_SetObjectPos
 >* **Parameters:**
->	* `index`: index_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
+>	* `index`: The index of the object to be moved
+>	* `Float:x, Float:y, Float:z`: The new position
 >* **Returns:**
 >	* 0 if the object doesn't exist
 >	* 1 if the new position was set successfully
@@ -291,8 +283,8 @@
 
 #### CA_SetObjectRot
 >* **Parameters:**
->	* `index`: index_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
+>	* `index`: The index of the object to be moved
+>	* `Float:rx, Float:ry, Float:rz`: The new rotation
 >* **Returns:**
 >	* 0 if the object doesn't exist
 >	* 1 if the new rotation was set successfully
@@ -301,22 +293,20 @@
 
 #### CA_CreateObject_DC
 >* **Parameters:**
->	* `modelid`: modelid_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
->	* `Float:drawdistance = 300.0`: Float:drawdistance = 300.0_INFO
+>	* `modelid`: The model to create
+>	* `Float:x, Float:y, Float:z`: The position in which to create the object
+>	* `Float:rx, Float:ry, Float:rz`: The rotation of the object
+>	* `Float:drawdistance = 300.0`: Whether or not to store this objects index for manual management
 >* **Returns:**
 >	* -1 if the object couldn't be created
 >	* -1 if there are too many "DC" objects
->	* The "DC" index of the created object
->* **Remarks:**
->	The index returned by this function can only be used by "DC" functions
+>	* The "DC" index of the created object>	The index returned by this function can only be used by "DC" functions
  
 ***
 
 #### CA_DestroyObject_DC
 >* **Parameters:**
->	* `index`: index_INFO
+>	* `index`: The DC index of the object to destroy
 >* **Returns:**
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
@@ -326,8 +316,8 @@
 
 #### CA_SetObjectPos_DC
 >* **Parameters:**
->	* `index`: index_INFO
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
+>	* `index`: The DC index of the object to be moved
+>	* `Float:x, Float:y, Float:z`: The new position
 >* **Returns:**
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
@@ -337,8 +327,8 @@
 
 #### CA_SetObjectRot_DC
 >* **Parameters:**
->	* `index`: index_INFO
->	* `Float:rx, Float:ry, Float:rz`: Float:rx, Float:ry, Float:rz_INFO
+>	* `index`: The DC index of the object to be moved
+>	* `Float:rx, Float:ry, Float:rz`: The new rotation
 >* **Returns:**
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
@@ -348,16 +338,12 @@
 
 #### CA_DestroyAllObjects_DC
 >* **Returns:**
-
->* **Remarks:**
 >	Destroys all DC objects
  
 ***
 
 #### CA_FindZ_For2DCoord
 >* **Returns:**
-
->* **Remarks:**
 >	The ColAndreas alternative for MapAndreas's entire function
 >	This function does everything MapAndreas is capable of doing, and without the ground limit
  
@@ -365,8 +351,8 @@
 
 #### CA_IsPlayerOnSurface
 >* **Parameters:**
->	* `playerid`: playerid_INFO
->	* `Float:tolerance = 1.5`: Float:tolerance = 1.5_INFO
+>	* `playerid`: The playerid to check
+>	* `Float:tolerance = 1.5`: The distance to check for the ground
 >* **Returns:**
 >	* 0 if the player is not on the ground
 >	* 1 if the player is on the ground
@@ -375,27 +361,23 @@
 
 #### CA_RemoveBarriers
 >* **Returns:**
->	* Always 1
->* **Remarks:**
->	Removes all of the barrier object collisions
+>	* Always 1>	Removes all of the barrier object collisions
 >	You must use this function before using `CA_Init`
  
 ***
 
 #### CA_RemoveBreakableBuildings
 >* **Returns:**
->	* Always 1
->* **Remarks:**
->	Removes all of the breakable object collisions
+>	* Always 1>	Removes all of the breakable object collisions
 >	You must use this function before using `CA_Init`
  
 ***
 
 #### CA_IsPlayerInWater
 >* **Parameters:**
->	* `playerid`: playerid_INFO
->	* `&Float:depth`: &Float:depth_INFO
->	* `&Float:playerdepth`: &Float:playerdepth_INFO
+>	* `playerid`: The playerid to check
+>	* `&Float:depth`: The depth
+>	* `&Float:playerdepth`: The depth of the player
 >* **Returns:**
 >	* 0 if the player is not in water
 >	* 1 if the player is in water
@@ -404,35 +386,31 @@
 
 #### CA_IsPlayerNearWater
 >* **Parameters:**
->	* `playerid`: playerid_INFO
->	* `Float:dist = 3.0`: Float:dist = 3.0_INFO
->	* `Float:height = 3.0`: Float:height = 3.0_INFO
+>	* `playerid`: The playerid to check
+>	* `Float:dist = 3.0`: The distance to check for water
+>	* `Float:height = 3.0`: The height the player can be from the water
 >* **Returns:**
 >	* 0 if the player is not in water
->	* 1 if the player is in water
->* **Remarks:**
->	Checks for water all around the player
+>	* 1 if the player is in water>	Checks for water all around the player
  
 ***
 
 #### CA_IsPlayerFacingWater
 >* **Parameters:**
->	* `playerid`: playerid_INFO
->	* `Float:dist = 3.0`: Float:dist = 3.0_INFO
->	* `Float:height = 3.0`: Float:height = 3.0_INFO
+>	* `playerid`: The playerid to check
+>	* `Float:dist = 3.0`: The distance to check for water
+>	* `Float:height = 3.0`: The height the player can be from the water
 >* **Returns:**
 >	* 0 if the player is not in water
->	* 1 if the player is in water
->* **Remarks:**
->	Checks for water only in front of the player
+>	* 1 if the player is in water>	Checks for water only in front of the player
  
 ***
 
 #### CA_IsPlayerBlocked
 >* **Parameters:**
->	* `playerid`: playerid_INFO
->	* `Float:dist = 1.5`: Float:dist = 1.5_INFO
->	* `Float:height = 0.5`: Float:height = 0.5_INFO
+>	* `playerid`: The playerid to check
+>	* `Float:dist = 1.5`: The distance to check for a wall
+>	* `Float:height = 0.5`: The height the wall can be from the ground
 >* **Returns:**
 >	* 0 if the player is not blocked
 >	* 1 if the player is blocked
@@ -441,7 +419,7 @@
 
 #### CA_GetRoomHeight
 >* **Parameters:**
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
+>	* `Float:x, Float:y, Float:z`: A point in the area to be checked
 >* **Returns:**
 >	* 0.0 if there is either no floor or no ceiling
 >	* The distance from the ceiling to the floor
@@ -450,8 +428,8 @@
 
 #### CA_GetRoomCenter
 >* **Parameters:**
->	* `Float:x, Float:y, Float:z`: Float:x, Float:y, Float:z_INFO
->	* `&Float:m_x, &Float:m_y`: &Float:m_x, &Float:m_y_INFO
+>	* `Float:x, Float:y, Float:z`: A point in the area to be checked
+>	* `&Float:m_x, &Float:m_y`: The center X and Y of the area
 >* **Returns:**
 >	* -1.0 if there isn't enough collisions to determine the center
 >	* The radius of the circle formed by the test
