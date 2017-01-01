@@ -1,12 +1,8 @@
 #### CA_Init
->* **Parameters:**
-
 >* **Returns:**
 >	* 0 when there is no data loaded (ex. when you don't have the data file)
 >	* 1 when loaded map successfully or was already loaded
->* **Remarks:**
 
- 
 ***
 
 #### CA_RemoveBuilding
@@ -18,7 +14,7 @@
 >	* 0 when the map is already initialized
 >	* 1 when successfully removed
 >* **Remarks:**
->	You must use this function before using `CA_Init`
+>	* You must use this function before using `CA_Init`
  
 ***
 
@@ -31,9 +27,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastLineID
@@ -46,7 +40,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* The index of the object the ray collided
 >* **Remarks:**
->	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
+>	* This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
  
 ***
 
@@ -62,7 +56,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* The index of the object the ray collided
 >* **Remarks:**
->	This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
+>	* This only works with objects created with `add` enabled in `CA_CreateObject`, such as the objects created by the "_DC" functions
  
 ***
 
@@ -78,9 +72,7 @@
 >	* -1 if the ray collided with more points than than permitted by the `size` parameter
 >	* 0 if the ray didn't collide with anything
 >	* The number of points collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastLineAngle
@@ -93,9 +85,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastReflectionVector
@@ -108,9 +98,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastLineNormal
@@ -123,9 +111,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_ContactTest
@@ -136,9 +122,7 @@
 >* **Returns:**
 >	* 0 if the object model doesn't collide with the world with the specified
 >	* 1 otherwise
->* **Remarks:**
 
- 
 ***
 
 #### CA_EulerToQuat
@@ -147,9 +131,7 @@
 >	* `&Float:x, &Float:y, &Float:z, &Float:w`: The quaternion angles returned
 >* **Returns:**
 >	* Always 1
->* **Remarks:**
 
- 
 ***
 
 #### CA_QuatToEuler
@@ -158,9 +140,7 @@
 >	* `Float:rx, Float:ry, Float:rz`: GTA euler rotations returned
 >* **Returns:**
 >	* Always 1
->* **Remarks:**
 
- 
 ***
 
 #### CA_GetModelBoundingSphere
@@ -171,9 +151,7 @@
 >* **Returns:**
 >	* 0 if the model is invalid
 >	* 1 otherwise
->* **Remarks:**
 
- 
 ***
 
 #### CA_GetModelBoundingBox
@@ -184,9 +162,7 @@
 >* **Returns:**
 >	* 0 if the model is invalid
 >	* 1 otherwise
->* **Remarks:**
 
- 
 ***
 
 #### CA_SetObjectExtraID
@@ -196,9 +172,7 @@
 >	* `data`: The data stored in the extra ID
 >* **Returns:**
 >	* Always 1 (which needs to be changed to be like CA_GetObjectExtraID's returns...)
->* **Remarks:**
 
- 
 ***
 
 #### CA_GetObjectExtraID
@@ -208,9 +182,7 @@
 >* **Returns:**
 >	* -1 if the index or type is invalid
 >	* The data stored in the extra ID
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastLineEx
@@ -224,9 +196,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_RayCastLineAngleEx
@@ -241,9 +211,7 @@
 >	* 0 if the ray didn't collide with anything
 >	* WATER_OBJECT if the ray collided with water
 >	* The model of the object the ray collided
->* **Remarks:**
 
- 
 ***
 
 #### CA_CreateObject
@@ -257,7 +225,7 @@
 >	* -1 if `add` is false
 >	* The index of the created collision object
 >* **Remarks:**
->	ONLY CREATES THE COLLISION, NOT THE IN-GAME OBJECT
+>	* ONLY CREATES THE COLLISION, NOT THE IN-GAME OBJECT
  
 ***
 
@@ -268,9 +236,7 @@
 >	* -1 if the specified model has no collision (should be changed to -2, to avoid confusion with unmanaged objects)
 >	* -1 if `add` is false
 >	* The index of the created collision object
->* **Remarks:**
 
- 
 ***
 
 #### CA_SetObjectPos
@@ -280,9 +246,7 @@
 >* **Returns:**
 >	* 0 if the object doesn't exist
 >	* 1 if the new position was set successfully
->* **Remarks:**
 
- 
 ***
 
 #### CA_SetObjectRot
@@ -292,9 +256,7 @@
 >* **Returns:**
 >	* 0 if the object doesn't exist
 >	* 1 if the new rotation was set successfully
->* **Remarks:**
 
- 
 ***
 
 #### CA_CreateObject_DC
@@ -308,7 +270,7 @@
 >	* -1 if there are too many "DC" objects
 >	* The "DC" index of the created object
 >* **Remarks:**
->	The index returned by this function can only be used by "DC" functions
+>	* The index returned by this function can only be used by "DC" functions
  
 ***
 
@@ -319,9 +281,7 @@
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
 >	* 1 or next interator index if the object was destroyed
->* **Remarks:**
 
- 
 ***
 
 #### CA_SetObjectPos_DC
@@ -332,9 +292,7 @@
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
 >	* 1 if the new position was set successfully
->* **Remarks:**
 
- 
 ***
 
 #### CA_SetObjectRot_DC
@@ -345,9 +303,7 @@
 >	* -1 if the index is invalid
 >	* -1 if the object doesn't exist
 >	* 1 if the new rotation was set successfully
->* **Remarks:**
 
- 
 ***
 
 #### CA_DestroyAllObjects_DC
@@ -356,7 +312,7 @@
 >* **Returns:**
 
 >* **Remarks:**
->	Destroys all DC objects
+>	* Destroys all DC objects
  
 ***
 
@@ -366,8 +322,8 @@
 >* **Returns:**
 
 >* **Remarks:**
->	The ColAndreas alternative for MapAndreas's entire function
->	This function does everything MapAndreas is capable of doing, and without the ground limit
+>	* The ColAndreas alternative for MapAndreas's entire function
+>	* This function does everything MapAndreas is capable of doing, and without the ground limit
  
 ***
 
@@ -378,9 +334,7 @@
 >* **Returns:**
 >	* 0 if the player is not on the ground
 >	* 1 if the player is on the ground
->* **Remarks:**
 
- 
 ***
 
 #### CA_RemoveBarriers
@@ -389,8 +343,8 @@
 >* **Returns:**
 >	* Always 1
 >* **Remarks:**
->	Removes all of the barrier object collisions
->	You must use this function before using `CA_Init`
+>	* Removes all of the barrier object collisions
+>	* You must use this function before using `CA_Init`
  
 ***
 
@@ -400,8 +354,8 @@
 >* **Returns:**
 >	* Always 1
 >* **Remarks:**
->	Removes all of the breakable object collisions
->	You must use this function before using `CA_Init`
+>	* Removes all of the breakable object collisions
+>	* You must use this function before using `CA_Init`
  
 ***
 
@@ -413,9 +367,7 @@
 >* **Returns:**
 >	* 0 if the player is not in water
 >	* 1 if the player is in water
->* **Remarks:**
 
- 
 ***
 
 #### CA_IsPlayerNearWater
@@ -427,7 +379,7 @@
 >	* 0 if the player is not in water
 >	* 1 if the player is in water
 >* **Remarks:**
->	Checks for water all around the player
+>	* Checks for water all around the player
  
 ***
 
@@ -440,7 +392,7 @@
 >	* 0 if the player is not in water
 >	* 1 if the player is in water
 >* **Remarks:**
->	Checks for water only in front of the player
+>	* Checks for water only in front of the player
  
 ***
 
@@ -452,9 +404,7 @@
 >* **Returns:**
 >	* 0 if the player is not blocked
 >	* 1 if the player is blocked
->* **Remarks:**
 
- 
 ***
 
 #### CA_GetRoomHeight
@@ -463,9 +413,7 @@
 >* **Returns:**
 >	* 0.0 if there is either no floor or no ceiling
 >	* The distance from the ceiling to the floor
->* **Remarks:**
 
- 
 ***
 
 #### CA_GetRoomCenter
@@ -475,8 +423,6 @@
 >* **Returns:**
 >	* -1.0 if there isn't enough collisions to determine the center
 >	* The radius of the circle formed by the test
->* **Remarks:**
 
- 
 ***
 
