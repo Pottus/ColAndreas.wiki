@@ -1,4 +1,4 @@
-## [colandreas](colandreas)
+## [ColAndreas Functions](colandreas)
 
 * [CA_Init](colandreas#ca_init)
 * [CA_RemoveBuilding](colandreas#ca_removebuilding)
