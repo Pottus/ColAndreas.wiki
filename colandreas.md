@@ -307,20 +307,12 @@
 ***
 
 #### CA_DestroyAllObjects_DC
->* **Parameters:**
-
->* **Returns:**
-
 >* **Remarks:**
 >	* Destroys all DC objects
  
 ***
 
 #### CA_FindZ_For2DCoord
->* **Parameters:**
-
->* **Returns:**
-
 >* **Remarks:**
 >	* The ColAndreas alternative for MapAndreas's entire function
 >	* This function does everything MapAndreas is capable of doing, and without the ground limit
@@ -338,8 +330,6 @@
 ***
 
 #### CA_RemoveBarriers
->* **Parameters:**
-
 >* **Returns:**
 >	* Always 1
 >* **Remarks:**
@@ -349,8 +339,6 @@
 ***
 
 #### CA_RemoveBreakableBuildings
->* **Parameters:**
-
 >* **Returns:**
 >	* Always 1
 >* **Remarks:**
