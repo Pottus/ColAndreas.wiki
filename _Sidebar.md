@@ -1,3 +1,14 @@
+## [Instructions](Instructions)
+
+* [Installing the Plugin](Instructions#installing)
+* [Building](Instructions#building)
+	* [Windows](Instructions#windows)
+		* [Plugin](Instructions#plugin)
+		* [Wizard](Instructions#wizard)
+	* [Linux](Instructions#linux)
+		* [Dynamic](Instructions#dynamic-version)
+		* [Static](Instructions#static-version)
+
 ## [Functions](Functions)
 
 * [CA_Init](Functions#ca_init)
@@ -37,14 +48,3 @@
 * [CA_IsPlayerBlocked](Functions#ca_isplayerblocked)
 * [CA_GetRoomHeight](Functions#ca_getroomheight)
 * [CA_GetRoomCenter](Functions#ca_getroomcenter)
-
-## [Instructions](Instructions)
-
-* [Installing the Plugin](Instructions#installing)
-* [Building](Instructions#building)
-	* [Windows](Instructions#windows)
-		* [Plugin](Instructions#plugin)
-		* [Wizard](Instructions#wizard)
-	* [Linux](Instructions#linux)
-		* [Dynamic](Instructions#dynamic-version)
-		* [Static](Instructions#static-version)
