@@ -37,3 +37,14 @@
 * [CA_IsPlayerBlocked](Functions#ca_isplayerblocked)
 * [CA_GetRoomHeight](Functions#ca_getroomheight)
 * [CA_GetRoomCenter](Functions#ca_getroomcenter)
+
+## [Instructions](Instructions)
+
+* [Installing the Plugin](Instructions#Installing)
+* [Building](Instructions#Building)
+	* [Windows](Instructions#Windows)
+		* [Plugin](Instructions#Plugin)
+		* [Wizard](Instructions#Wizard)
+	* [Linux](Instructions#Linux)
+		* [Dynamic](Instructions#Dynamic-Version)
+		* [Static](Instructions#Static-Version)
