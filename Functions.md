@@ -72,6 +72,8 @@
 >	* -1 if the ray collided with more points than than permitted by the `size` parameter
 >	* 0 if the ray didn't collide with anything
 >	* The number of points collided
+>* **Remarks:**
+>	* Currently doesn't order points in order of collision (you can still use the distances to sort them)
 
 ***
 
