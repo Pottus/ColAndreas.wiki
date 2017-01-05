@@ -48,3 +48,11 @@
 * [CA_IsPlayerBlocked](Functions#ca_isplayerblocked)
 * [CA_GetRoomHeight](Functions#ca_getroomheight)
 * [CA_GetRoomCenter](Functions#ca_getroomcenter)
+
+Credits:
+```
+Pottus, Chris420, and Slice - Original ColAndreas Plugin
+uint32 - Linux and other build fixes, fixed SA-MP object support
+codectile - Helped with stuff
+Crayder - New functions, water planes fix, future support
+```
