@@ -170,7 +170,7 @@
 #### CA_SetObjectExtraID
 >* **Parameters:**
 >	* `index`: The index of the ColAndreas object
->	* `type`: The index of the extra ID to be set
+>	* `type`: The index of the extra ID to be set (from 0 to 9)
 >	* `data`: The data stored in the extra ID
 >* **Returns:**
 >	* Always 1 (which needs to be changed to be like CA_GetObjectExtraID's returns...)
