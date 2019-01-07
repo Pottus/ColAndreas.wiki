@@ -1,4 +1,4 @@
-##Installing
+## Installing
 
 >1.	If you haven't done it yet, generate the ColAndreas database (*ColAndreas.cadb*). For doing this, run the Wizard executable (*ColAndreasWizard.exe*) and follow the instructions. Save the file in the folder *scriptfiles/colandreas*
 >2.	Add the server plugin:
@@ -25,14 +25,14 @@
 
 ***
 
-##Building
+## Building
 
->##Windows
->####Requirements
+>## Windows
+>#### Requirements
 >* [Visual Studio](https://www.visualstudio.com/) 2013: [Download](https://go.microsoft.com/fwlink/?LinkId=532495&type=WEB&clcid=0x409)
 >* [CMake](http://www.cmake.org/) build system: [Download](http://www.cmake.org/files/v3.3/cmake-3.3.0-win32-x86.exe)
 >
->####Plugin
+>#### Plugin
 >* Compile Bullet from source:
 >	* Download the source code from [here](https://github.com/bulletphysics/bullet3/archive/2.83.5.tar.gz).
 >	* Extract it to any location.
@@ -65,19 +65,19 @@
 >```
 >* Open the solution (*ColAndreas.sln*) using Visual Studio and compile it.
 >
->####Wizard
+>#### Wizard
 >* Use the provided solution file: *WizardApp/ColAndreasWizard/ColAndreasWizard.sln*
 >
 >***
 >
->##Linux
->####Requirements
+>## Linux
+>#### Requirements
 >* A C++ compiler with C++11 support ([GCC](https://gcc.gnu.org/)/[Clang](https://clang.llvm.org/))
 >* [CMake](http://www.cmake.org/) build system.
 >* [Bullet Physics](http://bulletphysics.org/) development files.
 >* [Git](https://git-scm.com/) version control.
 >
->####Dynamic version
+>#### Dynamic version
 >* Install the required packages:
 >	* **Ubuntu:** `sudo apt-get install libbullet-dev:i386 cmake g++-multilib git`
 >	* **IMPORTANT:** You require the 32bit version of Bullet, even if you're using a 64bit OS.
@@ -100,7 +100,7 @@
 >```
 >* The compiled file will be placed in the *build* folder.
 >
->####Static version
+>#### Static version
 >* Install the required packages:
 >	* **Ubuntu:** `sudo apt-get install cmake g++-multilib git`
 >* Compile Bullet from source:
