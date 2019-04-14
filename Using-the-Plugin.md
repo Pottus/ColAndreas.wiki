@@ -72,6 +72,16 @@ Raycasting is most basically the process of detecting a face between two points.
     * This is basically a series of `CA_RayCastLine` calls. This would be used if you wanted to for example, detect the width of a wall or detect collisions beyond said wall.
 
 ### Contact Test
+
 * **[CA_ContactTest](Functions#ca_contacttest)**
     * The contact testing function deserves it's own section, it's a bit different from the rest. `CA_ContactTest` is another way of testing collisions, without the line-of-sight limitation. Instead of using a ray, this function uses an object model.
     * For example, if you had an in-game house furniture editor. Say you wanted to be able to place a couch, but it must be within the walls of the house. You can run a `CA_ContactTest` using that couch model, current position, and current rotation and it will tell you whether this object collides with the ColAndreas world or not.
+
+## Model Sizes
+
+This plugin also includes it's very own functions to retrieve the size of object models. These are just like the old `modelsizes.inc`, but MUCH more precise and MUCH faster. In fact, I've release a new version of that model sizes library using these values. In that release I presented just (how far off)[https://github.com/Crayder/Model-Sizes-Plus/blob/master/README.md#extra] the old values were.
+
+* **[CA_GetModelBoundingSphere](Functions#ca_getmodelboundingsphere)**
+    * This will return the exact radius and offset of the model's collision.
+* **[CA_GetModelBoundingBox](Functions#ca_getmodelboundingbox)**
+    * This returns coordinates to put a box perfectly around the given model. Google "bounding box" or "AABB" for more information if needed.
