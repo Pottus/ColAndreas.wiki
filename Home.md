@@ -23,15 +23,23 @@ Notice, in the include there wrapper functions for creating `_SC` and `_DC` obje
 
 I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `CA_CreateObject_SC`, `CA_CreateDynamicObject_DC`, and `CA_CreateDynamicObject_SC`.
 
-* ### [CA_CreateObject](Functions#ca_createobject)
-    * This function creates ONLY the ColAndreas collision. When using this function, ColAndreas will add the specified model's mesh to it's map.
-    * Important note, this functions `add` parameter controls whether the ColAndreas collision will be stored with an accessible ID or not.
-        * When set to true, you can store the collision's index and use that to delete, move, or access information from the collision.
-        * When false, the collision is added to the ColAndreas and cannot be removed. This would be used for example when the object is not going to be moved or deleted like the SA map when loaded by `CA_Init`.
-* ### ColAndreas Object Manager Functions
-    * These all use the object manager provided in the include.
+* ### ColAndreas Collision Manager
+    * These are the internal plugin functions that handle the collision mesh used by ColAndreas. These do NOT handle the server map, they only handle the map in the ColAndreas plugin.
+    * ### [CA_CreateObject](Functions#ca_createobject)
+        * This function creates ONLY the ColAndreas collision. When using this function, ColAndreas will add the specified model's mesh to it's map.
+        * Important note, this functions `add` parameter controls whether the ColAndreas collision will be stored with an accessible ID or not.
+            * When set to true, you can store the collision's index and use that to delete, move, or access information from the collision.
+            * When false, the collision is added to the ColAndreas and cannot be removed. This would be used for example when the object is not going to be moved or deleted like the SA map when loaded by `CA_Init`.
+    * ### [CA_DestroyObject](Functions#ca_destroyobject)
+        * Use this to destroy the collision created by `CA_CreateObject`.
+        * This will only destroy the collision, not an object.
+        * Only works if the `add` parameter was enabled.
+    * ### [CA_SetObjectPos](Functions#ca_setobjectpos) and [CA_SetObjectRot](Functions#ca_setobjectrot)
+        * These are the only functions that are able to edit the collision data without removing or deleting a collision. They work just like the SA-MP SetObjectPos or Rot, except they only work for the collision and not an object.
+
+* ### ColAndreas Object Wrappers
+    * These all use the object manager provided in the include. They eliminate the need to use the `CA_Create/DestroyObject` functions. Use these to create either a regular SA-MP object or Streamer object, as well as the ColAndreas collision.
     * #### [CA_CreateObject_DC](Functions#ca_createobject_DC) and CA_CreateDynamicObject_DC
-        * These functions create either a regular SA-MP object or Streamer object, as well as the ColAndreas collision.
         * Since these functions are appended by `_DC`, the collisions are created with the `add` parameter being true.
         * These collisions and objects can be destroyed and accessed like regular objects.
     * #### CA_CreateObject_SC and CA_CreateDynamicObject_SC
