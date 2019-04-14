@@ -2,6 +2,7 @@
 
 * [San Andreas Map](Home#san-andreas-map)
 * [Object Manager](Home#object-manager)
+* [Raycasting](Home#raycast-functions)
 
 ## [Instructions](Instructions)
 
