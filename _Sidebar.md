@@ -1,13 +1,14 @@
+## [Home](Home)
+
+* [San Andreas Map](Home#san-andreas-map)
+* [Object Manager](Home#object-manager)
+
 ## [Instructions](Instructions)
 
 * [Installing the Plugin](Instructions#installing)
 * [Building](Instructions#building)
 	* [Windows](Instructions#windows)
-		* [Plugin](Instructions#plugin)
-		* [Wizard](Instructions#wizard)
 	* [Linux](Instructions#linux)
-		* [Dynamic](Instructions#dynamic-version)
-		* [Static](Instructions#static-version)
 
 ## [Functions](Functions)
 
