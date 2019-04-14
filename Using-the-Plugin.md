@@ -42,7 +42,9 @@ I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `
         * Use these to move or rotate objects handled by the `_DC` functions. They will not work for static `_SC` functions.
         * These functions will rotate both, the server object and the ColAndreas collision.
 
-## Raycast Functions
+## Collision Functions
+
+### Raycasting
 
 Raycasting is most basically the process of detecting a face between two points. ColAndreas provides mutliple functions to do so, each of which will tell you the exact point that was collided.
 
@@ -68,3 +70,8 @@ Raycasting is most basically the process of detecting a face between two points.
 
 * **[CA_RayCastMultiLine](Functions#ca_raycastmultiline)**
     * This is basically a series of `CA_RayCastLine` calls. This would be used if you wanted to for example, detect the width of a wall or detect collisions beyond said wall.
+
+### Contact Test
+* **[CA_ContactTest](Functions#ca_contacttest)**
+    * The contact testing function deserves it's own section, it's a bit different from the rest. `CA_ContactTest` is another way of testing collisions, without the line-of-sight limitation. Instead of using a ray, this function uses an object model.
+    * For example, if you had an in-game house furniture editor. Say you wanted to be able to place a couch, but it must be within the walls of the house. You can run a `CA_ContactTest` using that couch model, current position, and current rotation and it will tell you whether this object collides with the ColAndreas world or not.
