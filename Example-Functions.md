@@ -10,3 +10,4 @@ TODO - REGARDS;
 * CA_IsPlayerBlocked
 * CA_GetRoomHeight
 * CA_GetRoomCenter
+* CA_RayCastExplode
