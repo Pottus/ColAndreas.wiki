@@ -33,6 +33,10 @@ I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `
     * #### [CA_CreateObject_DC](Functions#ca_createobject_DC) and CA_CreateDynamicObject_DC
         * Since these functions are appended by `_DC`, the collisions are created with the `add` parameter being true.
         * These collisions and objects can be destroyed and accessed like regular objects.
+    * #### [CA_DestroyObject_DC](Functions#ca_destroyobject_DC) and CA_DestroyDynamicObject_DC
+        * TODO
+    * #### [CA_DestroyAllObjects_DC](Functions#ca_destroyallobjects_DC) and CA_DestroyDynamicObject_DC
+        * TODO
     * #### CA_CreateObject_SC and CA_CreateDynamicObject_SC
         * These functions work just like the `_DC` functions, however...
         * Since these are appended by `_SC`, the collisions are created with the `add` parameter being false.
@@ -76,6 +80,9 @@ Raycasting is most basically the process of detecting a face between two points.
 * **[CA_ContactTest](Functions#ca_contacttest)**
     * The contact testing function deserves it's own section, it's a bit different from the rest. `CA_ContactTest` is another way of testing collisions, without the line-of-sight limitation. Instead of using a ray, this function uses an object model.
     * For example, if you had an in-game house furniture editor. Say you wanted to be able to place a couch, but it must be within the walls of the house. You can run a `CA_ContactTest` using that couch model, current position, and current rotation and it will tell you whether this object collides with the ColAndreas world or not.
+
+## Extra ID's
+TODO
 
 ## Model Sizes
 
