@@ -4,7 +4,7 @@
 
 * [San Andreas Map](Using-the-Plugin#san-andreas-map)
 * [Object Manager](Using-the-Plugin#object-manager)
-* [Raycasting](Using-the-Plugin#raycast-functions)
+* [Collision Testing](Using-the-Plugin#collision-functions)
 
 ## [Instructions](Instructions)
 
