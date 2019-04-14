@@ -8,14 +8,14 @@
 * [Model Sizes](Using-the-Plugin#model-sizes)
 * [Extra ID's](Using-the-Plugin#extra-ids)
 
+* [Example Functions](Example-Functions)
+
 ## [Instructions](Instructions)
 
 * [Installing the Plugin](Instructions#installing)
 * [Building](Instructions#building)
 	* [Windows](Instructions#windows)
 	* [Linux](Instructions#linux)
-
-## [Example Functions](Example-Functions)
 
 ## [All Functions](Functions)
 
