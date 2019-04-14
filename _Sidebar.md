@@ -6,6 +6,7 @@
 * [Object Manager](Using-the-Plugin#object-manager)
 * [Collision Testing](Using-the-Plugin#collision-functions)
 * [Model Sizes](Using-the-Plugin#model-sizes)
+* [Extra ID's](Using-the-Plugin#extra-ids)
 
 ## [Instructions](Instructions)
 
@@ -14,7 +15,9 @@
 	* [Windows](Instructions#windows)
 	* [Linux](Instructions#linux)
 
-## [Functions](Functions)
+## [Example Functions](Example-Functions)
+
+## [All Functions](Functions)
 
 * [CA_Init](Functions#ca_init)
 * [CA_RemoveBuilding](Functions#ca_removebuilding)
