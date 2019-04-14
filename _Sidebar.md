@@ -5,8 +5,8 @@
 * [San Andreas Map](Using-the-Plugin#san-andreas-map)
 * [Object Manager](Using-the-Plugin#object-manager)
 * [Collision Testing](Using-the-Plugin#collision-functions)
-* [Model Sizes](Using-the-Plugin#model-sizes)
 * [Extra ID's](Using-the-Plugin#extra-ids)
+* [Model Sizes](Using-the-Plugin#model-sizes)
 * [Example Functions](Example-Functions)
 
 ## [Instructions](Instructions)
