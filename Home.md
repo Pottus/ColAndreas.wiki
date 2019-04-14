@@ -47,3 +47,33 @@ I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `
         * Since these are appended by `_SC`, the collisions are created with the `add` parameter being false.
         * These return the objects ID, but the collision is not managed with the object. If you destroy these objects, the collision will remain in the ColAndreas map.
         * As mentioned before, this would be for objects that you do not plan on moving or destroying. Like CA_Init.
+    * #### [CA_SetObjectPos_DC](Functions#ca_setobjectpos_dc) and [CA_SetObjectRot_DC](Functions#ca_setobjectrot_dc)
+        * Use these to move or rotate objects handled by the `_DC` functions. They will not work for static `_SC` functions.
+        * These functions will rotate both, the server object and the ColAndreas collision.
+
+## Raycast Functions
+
+Raycasting is most basically the process of detecting a face between two points. ColAndreas provides mutliple functions to do so, each of which will tell you the exact point that was collided.
+
+* **[CA_RayCastLine](Functions#ca_raycastline)**
+    * The main function. This is basically the point of the entire plugin, in one function. If you don't know which of these to use, this is probably the one you're looking for. Each of the following work like this one, but with added functionalities.
+* **[CA_RayCastLineID](Functions#ca_raycastlineid)**
+    * Use this if you would like to detect the ID of the collided collision object. Only works for `add` collisions.
+* **[CA_RayCastLineExtraID](Functions#ca_raycastlineextraid)**
+    * Use this if you would like to detect the Extra ID of the collided collision object. Only works for `add` collisions.
+    * See [CA_SetObjectExtraID](Functions#ca_setobjectextraid) and [CA_GetObjectExtraID](Functions#ca_getobjectextraid) for more information on Extra ID's.
+
+* **[CA_RayCastLineAngle](Functions#ca_raycastlineangle)**
+    * This works exactly like the main function, but also has parameters that store the X and Y angles needed to rotate an object to be perpendicular with the collided surface.
+* **[CA_RayCastReflectionVector](Functions#ca_raycastreflectionvector)**
+    * This works exactly like the main function, but also has parameters that store the normalized reflecting vector of the ray against the collided surface.
+    * For example, if you were to shine a laser on a mirror, this function can be used to determine where the laser will land.
+* **[CA_RayCastLineNormal](Functions#ca_raycastlinenormal)**
+    * This works exactly like the main function, but also has parameters that store the normalized normal vector of the collided surface.
+    * For example, a flat ground would be [0, 0, 1], because that would be facing upwards.
+
+* **[CA_RayCastLineEx](Functions#ca_raycastlineex)** and **[CA_RayCastLineAngleEx](Functions#ca_raycastlineangleex)**
+    * These both work like there normal counterparts, but also include parameters holding the collided objects position and rotation.
+
+* **[CA_RayCastMultiLine](Functions#ca_raycastmultiline)**
+    * This is basically a series of `CA_RayCastLine` calls. This would be used if you wanted to for example, detect the width of a wall or detect collisions beyond said wall.
