@@ -11,7 +11,7 @@ Visit the Functions page for a list of function provided by this include and plu
 
 Notice, in the include there wrapper functions for creating `_SC` and `_DC` objects. These functions represent the object manager provided by the include. These are NOT REQUIRED for creating the collisions! These are simply wrapper functions for `CA_CreateObject`, SA-MP's `CreateObject`, and Streamer's `CreateDynamicObject`.
 
-I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `CA_CreateObject_SC`, `CA_CreateDynamicObject_DC`, and `CA_CreateDynamicObject_SC.
+I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `CA_CreateObject_SC`, `CA_CreateDynamicObject_DC`, and `CA_CreateDynamicObject_SC`.
 
 * ### [CA_CreateObject](Functions#ca_createobject)
     * This function creates ONLY the ColAndreas collision. When using this function, ColAndreas will add the specified model's mesh to it's map.
