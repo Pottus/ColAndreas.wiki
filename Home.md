@@ -9,11 +9,13 @@ Visit the Functions page for a list of function provided by this include and plu
 
 ## San Andreas Map
 
-There are two functions in this entire library that handle the San Andreas native map, `CA_Init` and `CA_RemoveBuilding`. They are both really easy to use as long as you are using them in the right order.
+There are two main functions in this entire library that handle the San Andreas native map, `CA_Init` and `CA_RemoveBuilding`. They are both really easy to use as long as you are using them in the right order.
 
 The SA map is not loaded by default, you must use `CA_Init` to do that. That is all the function does.
 
 If you remove buildings from the SA map and there collision should not be loaded, you must use `CA_RemoveBuilding` before loading the map with `CA_Init`.
+
+There's also `CA_RemoveBarriers` to remove all of the native SA barriers (that block the bridges and other areas) and `CA_RemoveBreakableBuildings` to remove fences, haystacks, and other breakable objects. ColAndreas can't detect when these objects are broken, so you must use this function if you don't want floating collisions when they break.
 
 ## Object Manager
 
