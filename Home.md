@@ -20,11 +20,11 @@ I will explain the difference between `CA_CreateObject`, `CA_CreateObject_DC`, `
         * When false, the collision is added to the ColAndreas and cannot be removed. This would be used for example when the object is not going to be moved or deleted like the SA map when loaded by `CA_Init`.
 * ### ColAndreas Object Manager Functions
     * These all use the object manager provided in the include.
-    * ### [CA_CreateObject_DC](Functions#ca_createobject_DC) and CA_CreateDynamicObject_DC
+    * #### [CA_CreateObject_DC](Functions#ca_createobject_DC) and CA_CreateDynamicObject_DC
         * These functions create either a regular SA-MP object or Streamer object, as well as the ColAndreas collision.
         * Since these functions are appended by `_DC`, the collisions are created with the `add` parameter being true.
         * These collisions and objects can be destroyed and accessed like regular objects.
-    * ### CA_CreateObject_SC and CA_CreateDynamicObject_SC
+    * #### CA_CreateObject_SC and CA_CreateDynamicObject_SC
         * These functions work just like the `_DC` functions, however...
         * Since these are appended by `_SC`, the collisions are created with the `add` parameter being false.
         * These return the objects ID, but the collision is not managed with the object. If you destroy these objects, the collision will remain in the ColAndreas map.
