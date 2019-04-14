@@ -7,7 +7,6 @@
 * [Collision Testing](Using-the-Plugin#collision-functions)
 * [Model Sizes](Using-the-Plugin#model-sizes)
 * [Extra ID's](Using-the-Plugin#extra-ids)
-
 * [Example Functions](Example-Functions)
 
 ## [Instructions](Instructions)
