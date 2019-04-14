@@ -59,6 +59,7 @@ Raycasting is most basically the process of detecting a face between two points.
 * **[CA_RayCastLineExtraID](Functions#ca_raycastlineextraid)**
     * Use this if you would like to detect the Extra ID of the collided collision object. Only works for `add` collisions.
     * See [CA_SetObjectExtraID](Functions#ca_setobjectextraid) and [CA_GetObjectExtraID](Functions#ca_getobjectextraid) for more information on Extra ID's.
+    * Also see [Extra ID's](Using-the-Plugin#extra-ids) below.
 
 * **[CA_RayCastLineAngle](Functions#ca_raycastlineangle)**
     * This works exactly like the main function, but also has parameters that store the X and Y angles needed to rotate an object to be perpendicular with the collided surface.
@@ -82,7 +83,15 @@ Raycasting is most basically the process of detecting a face between two points.
     * For example, if you had an in-game house furniture editor. Say you wanted to be able to place a couch, but it must be within the walls of the house. You can run a `CA_ContactTest` using that couch model, current position, and current rotation and it will tell you whether this object collides with the ColAndreas world or not.
 
 ## Extra ID's
-TODO
+
+We wanted to give the server just a bit more insight on collided-object information, so extra ID's were born. You can use Extra ID's to store information such as bit-flags or anything. For example, you could store the object's streamer ID in Extra ID 0 and be able to obtain that information during a raycast. The functions to set and alternatively retrieve this information are described below. These only work for `add` objects (or `_DC` objects if you use the wrappers).
+
+* **[CA_SetObjectExtraID](Functions#ca_setobjectextraid)**
+    * Use this to set a ColAndreas collision's extra ID's.
+    * Extra ID's only range from 0 to 9, so you get a total of 10 data variables.
+    * The data in these variables is a regular 32bit integer.
+* **[CA_GetObjectExtraID](Functions#ca_getobjectextraid)**
+    * Use this to retrieve the extra data using the collision's stored index instead of [CA_RayCastLineExtraID](Functions#ca_raycastlineextraid).
 
 ## Model Sizes
 
