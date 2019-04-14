@@ -1,8 +1,10 @@
 ## [Home](Home)
 
-* [San Andreas Map](Home#san-andreas-map)
-* [Object Manager](Home#object-manager)
-* [Raycasting](Home#raycast-functions)
+## [Basic Usage](Using-the-Plugin)
+
+* [San Andreas Map](Using-the-Plugin#san-andreas-map)
+* [Object Manager](Using-the-Plugin#object-manager)
+* [Raycasting](Using-the-Plugin#raycast-functions)
 
 ## [Instructions](Instructions)
 
