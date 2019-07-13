@@ -241,6 +241,16 @@
 
 ***
 
+#### CA_IsValidObject
+>* **Parameters:**
+>	* `index`: Checks if an object with the ID provided exists
+>* **Returns:**
+>	* -1 if the specified model has no collision
+>	* 0 if the object does not exist
+>	* 1 if the object exists
+
+***
+
 #### CA_SetObjectPos
 >* **Parameters:**
 >	* `index`: The index of the object to be moved
