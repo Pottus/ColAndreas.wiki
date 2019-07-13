@@ -38,6 +38,7 @@
 * [CA_RayCastLineAngleEx](Functions#ca_raycastlineangleex)
 * [CA_CreateObject](Functions#ca_createobject)
 * [CA_DestroyObject](Functions#ca_destroyobject)
+* [CA_IsValidObject](Functions#ca_isvalidobject)
 * [CA_SetObjectPos](Functions#ca_setobjectpos)
 * [CA_SetObjectRot](Functions#ca_setobjectrot)
 * [CA_CreateObject_DC](Functions#ca_createobject_dc)
