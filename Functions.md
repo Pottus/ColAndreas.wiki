@@ -216,6 +216,19 @@
 
 ***
 
+#### CA_LoadFromDff
+>* **Parameters:**
+>	* `newid`: Custom model id to be added to col. pool
+>	* `dffFileName`: Dff file path you want to load its collision
+>* **Returns:**
+>	* -1 if plugin couldn't find/open file (related to permissions or wrong path)
+>	* 0 if dff file had no collision or corrupted data
+>	* 1 if loading dff file and reading collision data was successful objects)
+>* **Remarks:**
+>	* Loads collision from given dff file to support SA-MP 0.3DL custom models.
+ 
+***
+
 #### CA_CreateObject
 >* **Parameters:**
 >	* `modelid`: The collision model to create
