@@ -36,6 +36,7 @@
 * [CA_GetObjectExtraID](Functions#ca_getobjectextraid)
 * [CA_RayCastLineEx](Functions#ca_raycastlineex)
 * [CA_RayCastLineAngleEx](Functions#ca_raycastlineangleex)
+* [CA_LoadFromDff](Functions#ca_loadfromdff)
 * [CA_CreateObject](Functions#ca_createobject)
 * [CA_DestroyObject](Functions#ca_destroyobject)
 * [CA_IsValidObject](Functions#ca_isvalidobject)
