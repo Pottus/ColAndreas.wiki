@@ -20,6 +20,7 @@
 
 * [CA_Init](Functions#ca_init)
 * [CA_RemoveBuilding](Functions#ca_removebuilding)
+* [CA_RestoreBuilding](Functions#ca_restorebuilding)
 * [CA_RayCastLine](Functions#ca_raycastline)
 * [CA_RayCastLineID](Functions#ca_raycastlineid)
 * [CA_RayCastLineExtraID](Functions#ca_raycastlineextraid)
