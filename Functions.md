@@ -18,6 +18,19 @@
  
 ***
 
+#### CA_RestoreBuilding
+>* **Parameters:**
+>	* `modelid`: The model to be restored
+>	* `Float:x, Float:y, Float:z`: The coordinates in which the objects will be restored
+>	* `Float:radius`: The radius around the specified point to restored from
+>* **Returns:**
+>	* 0 when the map is not initialized
+>	* 1 when successfully restored
+>* **Remarks:**
+>	* You must use this function after using `CA_Init` 
+ 
+***
+
 #### CA_RayCastLine
 >* **Parameters:**
 >	* `Float:StartX, Float:StartY, Float:StartZ`: The beginning point of the ray
