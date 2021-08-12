@@ -20,7 +20,7 @@ You'll notice quite a few functions in the include that are provided just to mak
 * [CA_GetRoomCenter](CA_GetRoomCenter)
     * Casts 3 rays, in 120 degree angles from the specified point. If these are all successful then the circle they form is calculated. This function returns the center X and Y as parameters and the radius of the circle as the return value.
 * [CA_RayCastExplode](CA_RayCastExplode)
-    * Well... `CA_RayCastExplode` is it's own kind of monster. It casts rays in ALL directions. It's basically `CA_GetRoomCenter` but instead of returning the center of 3 points it returns every collided point as an array.
+    * It casts rays in ALL directions. It's basically `CA_GetRoomCenter` but instead of returning the center of 3 points it returns every collided point as an array.
     * This could be used for example, calculating the size of a room instead of just the center as `CA_GetRoomCenter` does.
 
 # Other Useful Functions
