@@ -1,3 +1,3 @@
 # Capability Demo
 
-[![](https://img.youtube.com/vi/aSabQWqQBkI/0.jpg)](https://www.youtube.com/watch?v=aSabQWqQBkI)
+[![ColAndreas](https://i.imgur.com/nDo8FBf.png)](https://www.youtube.com/watch?v=aSabQWqQBkI)
