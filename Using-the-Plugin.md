@@ -62,7 +62,8 @@ Raycasting is most basically the process of detecting a face between two points.
     * Use this if you would like to detect the Extra ID of the collided collision object. Only works for `add` collisions.
     * See [CA_SetObjectExtraID](Functions#ca_setobjectextraid) and [CA_GetObjectExtraID](Functions#ca_getobjectextraid) for more information on Extra ID's.
     * Also see [Extra ID's](Using-the-Plugin#extra-ids) below.
-
+* **[CA_RayCastMultiLine](Functions#ca_raycastmultiline)**
+    * This is basically a series of `CA_RayCastLine` calls. This would be used if you wanted to for example, detect the width of a wall or detect collisions beyond said wall.
 * **[CA_RayCastLineAngle](Functions#ca_raycastlineangle)**
     * This works exactly like the main function, but also has parameters that store the X and Y angles needed to rotate an object to be perpendicular with the collided surface.
 * **[CA_RayCastReflectionVector](Functions#ca_raycastreflectionvector)**
@@ -71,12 +72,11 @@ Raycasting is most basically the process of detecting a face between two points.
 * **[CA_RayCastLineNormal](Functions#ca_raycastlinenormal)**
     * This works exactly like the main function, but also has parameters that store the normalized normal vector of the collided surface.
     * For example, a flat ground would be [0, 0, 1], because that would be facing upwards.
-
 * **[CA_RayCastLineEx](Functions#ca_raycastlineex)** and **[CA_RayCastLineAngleEx](Functions#ca_raycastlineangleex)**
     * These both work like there normal counterparts, but also include parameters holding the collided objects position and rotation.
-
-* **[CA_RayCastMultiLine](Functions#ca_raycastmultiline)**
-    * This is basically a series of `CA_RayCastLine` calls. This would be used if you wanted to for example, detect the width of a wall or detect collisions beyond said wall.
+* **[CA_RayCastExplode](Functions#ca_raycastexplode)**
+    * It casts rays in ALL directions. It's basically [CA_GetRoomCenter](Functions#ca_getroomcenter) but instead of returning the center of 3 points it returns every collided point as an array.
+    * This could be used for example, calculating the size of a room instead of just the center as [CA_GetRoomCenter](Functions#ca_getroomcenter) does.
 
 ### Contact Test
 
