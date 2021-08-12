@@ -367,6 +367,16 @@
 
 ***
 
+#### CA_IsVehicleOnSurface
+>* **Parameters:**
+>	* `vehicleid`: The vehicleid to check
+>	* `Float:tolerance = 1.5`: The distance to check for the ground
+>* **Returns:**
+>	* 0 if the vehicle is not on the ground
+>	* 1 if the vehicle is on the ground
+
+***
+
 #### CA_RemoveBarriers
 >* **Returns:**
 >	* Always 1
@@ -388,11 +398,22 @@
 #### CA_IsPlayerInWater
 >* **Parameters:**
 >	* `playerid`: The playerid to check
->	* `&Float:depth`: The depth
->	* `&Float:playerdepth`: The depth of the player
+>	* `&Float:depth`: The lowest collision point found
+>	* `&Float:playerdepth`: How deep the player is below the surface
 >* **Returns:**
 >	* 0 if the player is not in water
 >	* 1 if the player is in water
+
+***
+
+#### CA_IsVehicleInWater
+>* **Parameters:**
+>	* `vehicleid`: The vehicleid to check
+>	* `&Float:depth`: The lowest collision point found
+>	* `&Float:vehicledepth`: How deep the vehicle is below the surface
+>* **Returns:**
+>	* 0 if the vehicle is not in water
+>	* 1 if the vehicle is in water
 
 ***
 
@@ -402,10 +423,23 @@
 >	* `Float:dist = 3.0`: The distance to check for water
 >	* `Float:height = 3.0`: The height the player can be from the water
 >* **Returns:**
->	* 0 if the player is not in water
->	* 1 if the player is in water
+>	* 0 if the player is not near water
+>	* 1 if the player is near water
 >* **Remarks:**
 >	* Checks for water all around the player
+ 
+***
+
+#### CA_IsVehicleNearWater
+>* **Parameters:**
+>	* `vehicleid`: The vehicleid to check
+>	* `Float:dist = 3.0`: The distance to check for water
+>	* `Float:height = 3.0`: The height the vehicle can be from the water
+>* **Returns:**
+>	* 0 if the vehicle is not near water
+>	* 1 if the vehicle is near water
+>* **Remarks:**
+>	* Checks for water all around the vehicle
  
 ***
 
@@ -415,10 +449,23 @@
 >	* `Float:dist = 3.0`: The distance to check for water
 >	* `Float:height = 3.0`: The height the player can be from the water
 >* **Returns:**
->	* 0 if the player is not in water
->	* 1 if the player is in water
+>	* 0 if the player is not facing water
+>	* 1 if the player is facing water
 >* **Remarks:**
 >	* Checks for water only in front of the player
+ 
+***
+
+#### CA_IsVehicleFacingWater
+>* **Parameters:**
+>	* `vehicleid`: The vehicleid to check
+>	* `Float:dist = 3.0`: The distance to check for water
+>	* `Float:height = 3.0`: The height the vehicle can be from the water
+>* **Returns:**
+>	* 0 if the vehicle is not facing water
+>	* 1 if the vehicle is facing water
+>* **Remarks:**
+>	* Checks for water only in front of the vehicle
  
 ***
 
@@ -430,6 +477,17 @@
 >* **Returns:**
 >	* 0 if the player is not blocked
 >	* 1 if the player is blocked
+
+***
+
+#### CA_IsVehicleBlocked
+>* **Parameters:**
+>	* `vehicleid`: The vehicleid to check
+>	* `Float:dist = 1.5`: The distance to check for a wall
+>	* `Float:height = 0.5`: The height the wall can be from the ground
+>* **Returns:**
+>	* 0 if the vehicle is not blocked
+>	* 1 if the vehicle is blocked
 
 ***
 
@@ -451,4 +509,3 @@
 >	* The radius of the circle formed by the test
 
 ***
-
