@@ -358,6 +358,8 @@
 ***
 
 #### CA_RayCastExplode
+>* **Returns:**
+>	* Every collided point as an array
 >* **Remarks:**
 >	* Explode ray casts in every direction
  
