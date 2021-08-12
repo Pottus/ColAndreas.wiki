@@ -36,7 +36,7 @@ You'll notice quite a few functions in the include that are provided just to mak
 # Other Useful Functions
 
 ## Math
-* [CA_EulerToQuat](CA_EulerToQuat)
+* [CA_EulerToQuat](Functions#ca_eulertoquat)
     * Converts a Euler angle to Quaternion
-* [CA_QuatToEuler](CA_QuatToEuler)
+* [CA_QuatToEuler](Functions#ca_quattoeuler)
     * Converts a Quaternion angle to Euler
