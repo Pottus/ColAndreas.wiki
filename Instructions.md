@@ -19,6 +19,9 @@
 >	// Create objects and add them to the simulation
 >	CA_CreateDynamicObjectEx_SC();
 >
+>	// Objects need to be restored AFTER calling CA_Init
+>	CA_RestoreBuilding();
+>
 >	return 1;
 >}
 >```
