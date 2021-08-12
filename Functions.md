@@ -357,6 +357,12 @@
  
 ***
 
+#### CA_RayCastExplode
+>* **Remarks:**
+>	* Explode ray casts in every direction
+ 
+***
+
 #### CA_IsPlayerOnSurface
 >* **Parameters:**
 >	* `playerid`: The playerid to check
